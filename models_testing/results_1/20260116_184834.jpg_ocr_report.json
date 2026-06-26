@@ -1,0 +1,310 @@
+{
+  "image": "/content/in_out/preprocessed_forms/20260116_184834.jpg_preprocessed.png",
+  "models": {
+    "EasyOCR": {
+      "full_text": "১4: ঘোষ মষপ্দ:\nবিষ্পেধমযেদমসে দেপসদহাPিম\nদৃখ শূশবে\nআশপায়পোচরুশে হওযা শেনো দ ঘুপবহেও দমে\nসুবের যে কোনো\nবৃ্দি দুইসতাহেককে\n{ষ বেোনো শাধা যাশশ\nসমর ব্যধা\nপচয্গইশাহে বয ধাম\nবিদতে স্পূ্কিদদবন\nসপ্মযা\nবমযযেেনোপর়বত\nক\nসা\nমেবিব শ্যাপযক্রীনিং\nযাডবিক `\nসমাতবিক `\nশেমপ্রশতিশস্`ির্র থেকে যসপত? বেশি\nথন\nমাবরম০\nH\nশরবাসোমসূৃক\nযR\n2$7\nঅগুযবদে উদ্ব পূয়বৃত্ত ৩ত\nসতাহো\nকেসয এেকেনলাম\n২০\nহাসেতসকাতে\nযাবাচসিচিন হওয়\nসবা' সমর\"\nশেমপা বা\n8য >\n১\nসস্তাহের*\n1৩\nপড়তে সপূবধ\nঘেবে Vাওয়া '\nঢ ভত্দকোবন ননোদদত\"\nপ৮ ২ওযা\n!\nআপমকি তেমানে?\nশবশ ঙ্পুষা\nববাবো বেউবি তেেঘানে বদ্সাযোশে\nস1াচচু্বসজ্ঞা\nডুসম্ে\nবব্সাবোশো ইতিহাস\nণ]চ নদ্মশঙ্পপারধান/\nসন . (মহিলা)\nপয়শদপসসতে অসুক?\nডুনে সপদ\nসসবমথ্যেন্যরে বঘানো ত্রাা\nগুনোসকা ববংসববদজ\nভল\n৪বব শ্যাপ্বকন্\n4০ ৩;\nপাতনকL 5\"'\nসমডবব `\nপ০Iয় সেটিবা)\nযোশানয০\nসাববেমী]\nম'\nTUিমপত\nযেনোপোমোপবোমপোত\nসহবাসো পব বম্পত\nদুৃপবযুষ যেম এ\nI1\nব্যাপমস্াদি -RPV পয়়   সমুমা ফিট\nনেংIা /\nনেওয়াহানি `\nবোশামযা `\nঘনা কাবনে[]\n4১:\nমহিশা এব পুষ়ব\nঐক্ব গবব\nক৮ হয়\n23৮\n;\nচবাRনH\nমোসবী\n\"1সবানাব)\nবাপস শচ\n8978|'\nরিবেশ\nকু\nঢRি রোেব ওক পাদ্গেন\n২০ ২\nপিরিবডের\nবূ",
+      "region_count": 89,
+      "runtime_sec": 193.9149329662323,
+      "error": null,
+      "raw_output": {
+        "regions": 89
+      },
+      "sample_regions": [
+        {
+          "text": "১4: ঘোষ মষপ্দ:",
+          "conf": 0.005334379883732941,
+          "lang": "bn"
+        },
+        {
+          "text": "বিষ্পেধমযেদমসে দেপসদহাPিম",
+          "conf": 0.022127222427357457,
+          "lang": "bn"
+        },
+        {
+          "text": "দৃখ শূশবে",
+          "conf": 0.0933647697564446,
+          "lang": "bn"
+        },
+        {
+          "text": "আশপায়পোচরুশে হওযা শেনো দ ঘুপবহেও দমে",
+          "conf": 0.004569855192961662,
+          "lang": "bn"
+        },
+        {
+          "text": "সুবের যে কোনো",
+          "conf": 0.1289551670436268,
+          "lang": "bn"
+        },
+        {
+          "text": "বৃ্দি দুইসতাহেককে",
+          "conf": 0.09148698235926404,
+          "lang": "bn"
+        },
+        {
+          "text": "{ষ বেোনো শাধা যাশশ",
+          "conf": 0.09130285895916648,
+          "lang": "bn"
+        },
+        {
+          "text": "সমর ব্যধা",
+          "conf": 0.12806947780540848,
+          "lang": "bn"
+        },
+        {
+          "text": "পচয্গইশাহে বয ধাম",
+          "conf": 0.007462137787350633,
+          "lang": "bn"
+        },
+        {
+          "text": "বিদতে স্পূ্কিদদবন",
+          "conf": 0.06392509167714919,
+          "lang": "bn"
+        }
+      ]
+    },
+    "GoogleVision": {
+      "full_text": ":\nতকরণ : ডিভোস করুন রোগীর নাচের কোনও\nছकिना\n১: মহিলা এবং পুরু\nশেষিক\nমুখ খুলতে কষ্ট হয়\nআলসার/প্যাচ/সুখে হওয়া কোনো ঘী মুসপ্তাহেও কনে\nমুখের যে কোনো বৃদ্ধি দুই সপ্তাহে কমেনি\nমুখে যে কোনো সাদা বা লাল প্যাচ বা দুই সপ্তাহে কমে যায়নি\nচিবানোর সময় ব্যথা\nগিলতে অসুবিধা শরীরে আলাদা ি\nআপনার কন্ঠস্বরের যে কোনো পরিবর্তন\nনা\nशेन\nনা\nজ্বর > ২ সপ্তাহের*\nওपন হ্রাস\nরাত্রিবেলা ঘেমে যাওয়া •\nমৌষিক ক্যান্সার স্ক্রীনি‍\nস্বাভাবিক\nকোন প্রাকৃতিক ছিদ্র থেকে রক্তপাত? (কাশি, প্রস্রাব, পায়খানার\nশ্বাস-প্রশ্বাসের অসুবিধা\nসাপ্তাহের বেশি সময় থেকে\nকর সঙ্গে রক্ত\nঅস্বাভাবিক\nমনা করেছেন\n257 তালু বা সোল উপর পুরাবৃত্ত ক্ষত\n২৭০ হাতের তালকাতে বাৱে ৰাৱে কিন কিননি হওয়া\nমেঘলা বা ঝাপসা দৃষ্টি\n297 | চোখের ব্যথা এক সপ্তাহেরও বেশি সময় ধরে থাকে\n501 এক সপ্তাহের বেশি সময় ধরে চোখ লাল হওয়া\nহা\n4)\nপড়তে অসুবিধা\n37\nনা\nহা\nআপনি কি বর্তমানে চিৰি রোধক ওষুধ খাচ্ছেন **\n२४\nপ্রাণে\nএণে অजूবিধা\nলা\nar\nপিটুনির ইতিহাস\nপরিবারের কেউ কি বর্তমানে যক্ষ্মারোগে ভুগছেন **\nযক্ষ্মারোগের ইতিহাস\n২: স্তন (মহিলা)\nনা\nনা। ঘন ঘন পাতলা পায়খান। পায়খানা পাস করতে অসুবিধা?\nনা\nগুনের ব্যাপার স্ক্রনিং\nপরে ৩: পরায়ু (মহিলা)\nতবে গ\nস্তনবৃন্ত থেকে রক্তে লাগানো বাৰ\nতনের আকার এবং আকারে পরিবর্তন\nস্বাভাবিক। 6 অস্বাভাবিক\nযোগ্য নয় ..\nমনা করেছেন\nপিরিয়ডের মক্তেপাত\nমেনোপোজের পরে রক্তপাত\nসহবাসের পর রক্তপাত\nOVERLY\nদুর্গন্ধযুক্ত যোনি আৰ\nস্নায়ু ক্যান্সার স্ক্রীনিং - HPV স্বয়ং নমুনা কিট\nপ্র\nনেওয়া নেওয়া হয়নি\nযোগ্য নয়\nমনা করেছেন\nक\nam\n厝\nा",
+      "region_count": 264,
+      "runtime_sec": 0.5635991096496582,
+      "error": null,
+      "raw_output": {
+        "pages": 1,
+        "detected_languages": [
+          {
+            "language": "bn",
+            "confidence": 0.9000107
+          },
+          {
+            "language": "as",
+            "confidence": 0.0650307
+          },
+          {
+            "language": "en",
+            "confidence": 0.0068698865
+          },
+          {
+            "language": "hi",
+            "confidence": 0.0031905496
+          }
+        ]
+      },
+      "sample_regions": [
+        {
+          "text": ":",
+          "conf": 0.26718608,
+          "lang": "en"
+        },
+        {
+          "text": "তকরণ",
+          "conf": 0.8034692,
+          "lang": "bn"
+        },
+        {
+          "text": ":",
+          "conf": 0.8034692,
+          "lang": "en"
+        },
+        {
+          "text": "ডিভোস",
+          "conf": 0.8034692,
+          "lang": "bn"
+        },
+        {
+          "text": "করুন",
+          "conf": 0.8034692,
+          "lang": "bn"
+        },
+        {
+          "text": "রোগীর",
+          "conf": 0.8034692,
+          "lang": "bn"
+        },
+        {
+          "text": "নাচের",
+          "conf": 0.8034692,
+          "lang": "bn"
+        },
+        {
+          "text": "কোনও",
+          "conf": 0.8034692,
+          "lang": "bn"
+        },
+        {
+          "text": "ছ",
+          "conf": 0.593174,
+          "lang": "bn"
+        },
+        {
+          "text": "किना",
+          "conf": 0.593174,
+          "lang": "en"
+        }
+      ]
+    },
+    "LayoutLMv3": {
+      "full_text": "Ġts ĠA te Ġshell Ġspe ĠT Ġe pee Ġ[ e I Ġ[ ra i Ġ( 62 25 96 ĠI he Ġfelt Ġe 2 e ĠB IB Ġe ĠB hi ĠL h Ġa ifle ĠL ala ĠIb ĠL bl le Ġbe 2 } e > Ġh d Ġhe he Ġbe edd ĠZ 7 D le ĠBh ĠW b ĠLtd ) Ġtr ) Ġshe Ġbed ĠH EMP Ġ[ kr Ġ[ AD I ĠI OS ĠI le Ġ/ A lf hs / B ike Lo | tar ĠB SL , Ġ2 b Ġ[ L od ite ĠÂ° C Ġfe Ġke Ġ| Ġ2 288 Ġ[ ed ule ĠOle L d ) ĠBAD IM ĠBI l g IED Ġb ess ĠLeon ia ] Ġs S . H id le ĠSke Ġe is Ġ= p ĠOf Ġ|",
+      "region_count": 131,
+      "runtime_sec": 11.196439743041992,
+      "error": null,
+      "raw_output": {
+        "total_tokens": 131,
+        "unk_tokens": 0,
+        "unk_ratio": 0.0,
+        "bengali_failure_note": "0/131 tokens = [UNK] (0.0%). Bengali outside vocab. Layout structure detection still valid."
+      },
+      "sample_regions": [
+        {
+          "text": "Ġts",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "ĠA",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "te",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġshell",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġspe",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "ĠT",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġe",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "pee",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġ[",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": "e",
+          "conf": 0.0,
+          "lang": "en"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "mean_confidence": {
+      "EasyOCR": {
+        "mean": 0.1917,
+        "min": 0.003,
+        "max": 0.9559,
+        "interpretation": "LOW"
+      },
+      "GoogleVision": {
+        "mean": 0.8514,
+        "min": 0.2672,
+        "max": 0.9863,
+        "interpretation": "HIGH"
+      },
+      "LayoutLMv3": {
+        "mean": 0.8702,
+        "min": 0.0,
+        "max": 1.0,
+        "interpretation": "HIGH"
+      }
+    },
+    "bengali_char_ratio": {
+      "EasyOCR": {
+        "ratio": 0.9119,
+        "interpretation": "✅ GOOD (predominantly Bengali)"
+      },
+      "GoogleVision": {
+        "ratio": 0.9342,
+        "interpretation": "✅ GOOD (predominantly Bengali)"
+      },
+      "LayoutLMv3": {
+        "ratio": 0.0,
+        "interpretation": "❌ POOR (non-Bengali output)"
+      }
+    },
+    "cross_model_jaccard": {
+      "EasyOCR vs GoogleVision": {
+        "jaccard": 0.0342,
+        "shared_words": 11,
+        "interpretation": "❌ LOW AGREEMENT"
+      },
+      "EasyOCR vs LayoutLMv3": {
+        "jaccard": 0.0127,
+        "shared_words": 3,
+        "interpretation": "❌ LOW AGREEMENT"
+      },
+      "GoogleVision vs LayoutLMv3": {
+        "jaccard": 0.0,
+        "shared_words": 0,
+        "interpretation": "❌ LOW AGREEMENT"
+      }
+    },
+    "word_count_consistency": {
+      "per_model": {
+        "EasyOCR": 158,
+        "GoogleVision": 175,
+        "LayoutLMv3": 81
+      },
+      "cv": 0.2964,
+      "interpretation": "⚠️  MODERATE"
+    },
+    "confidence_stddev": {
+      "EasyOCR": {
+        "stddev": 0.19,
+        "interpretation": "⚠️  MODERATE"
+      },
+      "GoogleVision": {
+        "stddev": 0.1417,
+        "interpretation": "⚠️  MODERATE"
+      },
+      "LayoutLMv3": {
+        "stddev": 0.3361,
+        "interpretation": "❌ HIGH variation"
+      }
+    },
+    "type_token_ratio": {
+      "EasyOCR": {
+        "ttr": 0.9875,
+        "unique": 158,
+        "total": 160,
+        "interpretation": "✅ GOOD diversity"
+      },
+      "GoogleVision": {
+        "ttr": 0.7543,
+        "unique": 175,
+        "total": 232,
+        "interpretation": "✅ GOOD diversity"
+      },
+      "LayoutLMv3": {
+        "ttr": 0.6694,
+        "unique": 81,
+        "total": 121,
+        "interpretation": "✅ GOOD diversity"
+      }
+    },
+    "consensus_words": {
+      "count": 0,
+      "words": [],
+      "note": "Words ALL models agree on — highest reliability"
+    }
+  }
+}

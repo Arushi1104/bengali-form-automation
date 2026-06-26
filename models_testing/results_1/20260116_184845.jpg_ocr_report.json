@@ -1,0 +1,314 @@
+{
+  "image": "/content/in_out/preprocessed_forms/20260116_184845.jpg_preprocessed.png",
+  "models": {
+    "EasyOCR": {
+      "full_text": "408 বদদচ্ব (েবম#ংতমকে)\nপাানো বা চটা সরম্য শধতা বোবা\nদৈনপনকাব্কম্েদ েয পেেশ্াব প্বা সরবেষ বসঘচ\nবা; ইঢা য চরদে্ট ববহা সবওন ্বোসহাবয এরম্ম\nঘশ বেবএসনি ফেনো শ্রবিব্মকব্তার ডৃগবে\nমপনযযাচ\nশেবে মবযাহিবো যসিবিকম\nচুসে 46# !\nউবঞষ্কডঞডনকতউপপবক্ব্বিযশে কেন এফট-থীীহা তাহপে রেবে আবঘেরন্াদযবে\nপঠাতে ঈবে / বেঋন বষধন\nঘটিব্যা অকিসা পা8য ধায়া\nধা বতবিবশথী বরবেপাবশ শেঙয় ৩্য়\nপ্াযনবূসসংকরেঞনি্নষ্টাটাকদবেশে প্স\nবনউনাযীতাহশেে মেওঞচউRপববাবোসসপসদস্যো পমশবতে হবে/\n46 ৭ : COPD বধসিক্চ\nএরবোদ্য সাঙশতেকচরিন\nবাসার মন্য ব্যবসভ ববপাণীয় ধবন\nবগ্রা কসনো সবশচাশে / পেববে রেব/ববী  কেয়েক্ি/ এশপিত\n41 4406স[0%#1\nসমবো সশচংশপড়নো/ আবনপেড়চানো . পাতা/বৌদ;\nদ্যাস এব #শোবসপেধাবেবিষকমবেন ঈদাচটক\nকচধানা উত্যব]\n`:\nPRQ 2\nত2সগহশাপ্মমকাষতসমচ|্যযরত্রকnিত হসেছ?\n9ধ7 ২ম}\nেকRনধেবে\n2})\nবমিনয\nকিুবতে সবযতনদা\n+১\n{৩\nনিব্যঙ্দতত হতাব্ব্সিশিহনা\n+১\n!২\n4৩\nঘ৪ ফেটকোজ্সেয় যবতাক CHOMসPHসUPBC) পঠতেহবো\nসম্সঘায্য উপকেন্তর :\nতামিব : % ... 3.:.১$.\nসসকেবি রোপ বহ্য মমিব নং :\nহিত্বশরকাকবরব _১৪_০ 947 & : ,",
+      "region_count": 41,
+      "runtime_sec": 201.2473635673523,
+      "error": null,
+      "raw_output": {
+        "regions": 41
+      },
+      "sample_regions": [
+        {
+          "text": "408 বদদচ্ব (েবম#ংতমকে)",
+          "conf": 0.041606250781218435,
+          "lang": "bn"
+        },
+        {
+          "text": "পাানো বা চটা সরম্য শধতা বোবা",
+          "conf": 0.019192380350823587,
+          "lang": "bn"
+        },
+        {
+          "text": "দৈনপনকাব্কম্েদ েয পেেশ্াব প্বা সরবেষ বসঘচ",
+          "conf": 0.007105529009940926,
+          "lang": "bn"
+        },
+        {
+          "text": "বা; ইঢা য চরদে্ট ববহা সবওন ্বোসহাবয এরম্ম",
+          "conf": 0.008184029127114354,
+          "lang": "bn"
+        },
+        {
+          "text": "ঘশ বেবএসনি ফেনো শ্রবিব্মকব্তার ডৃগবে",
+          "conf": 0.005205446751373222,
+          "lang": "bn"
+        },
+        {
+          "text": "মপনযযাচ",
+          "conf": 0.03930704859087096,
+          "lang": "bn"
+        },
+        {
+          "text": "শেবে মবযাহিবো যসিবিকম",
+          "conf": 0.046903965219544395,
+          "lang": "bn"
+        },
+        {
+          "text": "চুসে 46# !",
+          "conf": 0.03641550004546935,
+          "lang": "mixed"
+        },
+        {
+          "text": "উবঞষ্কডঞডনকতউপপবক্ব্বিযশে কেন এফট-থীীহা তাহপে রেবে আবঘেরন্াদযবে",
+          "conf": 0.0010908904587579374,
+          "lang": "bn"
+        },
+        {
+          "text": "পঠাতে ঈবে / বেঋন বষধন",
+          "conf": 0.07674559715438936,
+          "lang": "bn"
+        }
+      ]
+    },
+    "GoogleVision": {
+      "full_text": "শিশু প্রবণ নির্দিষ্ট (৬০ বছর এবং তার বেশি)\nদাড়ানো বা হাঁটার সময় অস্থিরতা বোধ করা\nদৈনন্দিন কাজকর্ম যেমন খাওয়া, পোশাক পরা, সামপোজ করা, মান\nকরা, হাঁটা বা টয়লেট ব্যবহার করার জন্য অন্যদের সাহায্য প্রয়োজন।\nচলে বাধা দেয় এমন কি কোনো শারীরিক অক্ষমতায় ভুগছেন\nআপনার কাছের লোকের নাম বা নিজের বাড়ির ঠিকানা তুলে যাও\nউত্তরের ক্ষেত্রে এটি উপরে উল্লিখিত উপসর্গগুলির মধ্যে কোন একটি “হ্যাঁ” হয়, তাহলে রোগীকে অবিলম্বে নিকটস্থ স্বাস্থ্য কেন্দ্রে পাঠাতে হবে। যেখানে এবং\nডক্যাল অফিসার পাওয়া যায়।\n• যদি প্রতিক্রিয়া \"হ্যাঁ\"- কর্মের পরামর্শ দেওয়া হয়: স্পন্টা নমুনা সংগ্রহ এবং নিকটস্থ নিকটস্থ এই পরীক্ষা কেন্দ্রে পরিবহন।\nযদি উত্তর হ্যাঁ তাহলে এ এন এম / এম পি ডব্লিউ দ্বারা পরিবারের সকল সদস্যের পরীক্ষা করতে হবে ।\n'\n*ST: COPD\nপ্রযোজ্য সবগুলোতে বৃত্ত\nরান্নার জন্য ব্যবহৃত জ্বলানীর ধরন - প্রাণী/কালের অবশিষ্টাংশ/ গোবরের কেক/কয়লা/ কেরোসিন) এলপিজি\nপেশাগত এক্সপোজার - ফসলের অবশিষ্টাংশ পোড়ানো / আবর্জনা পোড়ানো - পাতা/ ধৌরা, গ্যাস এবং ধূলো এক্সপোজার যেমন নিয়ে কাজ কর বেন ইটের ভাটা এবং ফারে\nকারখানা ইত্যাদি।\n: PHQ 2\nগত 2 সপ্তাহ পরে, আপনি নিত সমস্যাগুলির দ্বারা, হতবার বিরক্ত হয়েছেন।\n১. কিছু করতে আগ্রহি বা আনা?\n২. নিষর অনুভূতি, হতাশ বা আশাহীন?'\nসম্পূর্ণ ধনীকন\nএখন হয়নি\nকकून হরন\nঅনেক দিন থেকে\n0\n+3\n+2\nযার মেট স্কোর এর চেয়ে বেশি তাকে CHO MO (PHCUPEC) পাঠাতে হবে৷\nহিতাধিকারী শনাক্ত করার পর\nসীল স্বাস্থ্য উপকেন্দ্ৰ : .....\nMegharia se\nতারিখ : 7.3.25...........\nঅসংক্রমিত রোগ ৰহির কমিক নং :\n1\n1\n+9\n+9",
+      "region_count": 275,
+      "runtime_sec": 0.4989013671875,
+      "error": null,
+      "raw_output": {
+        "pages": 1,
+        "detected_languages": [
+          {
+            "language": "bn",
+            "confidence": 0.94070685
+          },
+          {
+            "language": "as",
+            "confidence": 0.019208953
+          },
+          {
+            "language": "en",
+            "confidence": 0.016541783
+          },
+          {
+            "language": "ig",
+            "confidence": 0.01217197
+          }
+        ]
+      },
+      "sample_regions": [
+        {
+          "text": "শিশু",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "প্রবণ",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "নির্দিষ্ট",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "(",
+          "conf": 0.86304396,
+          "lang": "en"
+        },
+        {
+          "text": "৬০",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "বছর",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "এবং",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "তার",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": "বেশি",
+          "conf": 0.86304396,
+          "lang": "bn"
+        },
+        {
+          "text": ")",
+          "conf": 0.86304396,
+          "lang": "en"
+        }
+      ]
+    },
+    "LayoutLMv3": {
+      "full_text": "ĠS _ Ġe i Ġeb Ġ| ĠDI Z ĠMe ir Ġ| ĠB INA ĠLove Ġdel a Ġbi N sl be ĠLee ) Ġ2 Ġfet e Ġb > Ġt ks ? Ġ[ e ld ĠLo ? ĠG ile g Ġ| ĠHE IR S Ġf hl alle ĠBh If e ke Ġf oto ĠBI BS ĠB led ĠA 09 4 ĠL b Ġ[ ale ĠâĢ ĺ bd Ġbe Ġ[ B b ĠBill ad ial le ĠBle ĠD ile lla ) ĠU Ol ke Ġbeh ) Ġfec al Ġb hai ) ĠD sl ĠNS Ġ2 Ġe e Ġ| Ġye Ġ( y oun Ġur Ġmon ) Ġa i ig igs Ġ80 M ĠIter Ġ[ b > ĠJol ĠB x ] Ġb ste h ) ĠB ll ale ĠI ED Ġ[ L ok ĠS b Ġke lf le ĠâĢ ĺ U IR d Ġ/ ĠJ oul le Ġ- ĠIM AM ĠG ils ĠW b ) ĠM l k ĠBo il ie ĠP II g 1 B 9 ĠLIC ĠâĢ ĺ BE Ġdir ĠAdd Ġbl ed ) Ġfr r te ĠBl o | D j ate lad ĠQ js ia Ġ56 S Ġb j ĠL ef lore Ġ[ beta ĠW pb lic y Ġ/ Ġ[ N + 21 G illa ? Ġje 3 l G le lb ld ĠBl od led s Ġ- ĠBl iol le ĠI ED ĠAle l bel ar Ġbl le ll ad Â» Ġ/ ĠP | I BI b ) Ġ/ Ġ[ let Ġ/ Ġdd ) ĠB SD b Il 6 ) Ġ/ Ins ig le l bl a ĠBl od ked e / ll om ĠâĢĶ Ġb BR ĠB ile l bt ĠAG b ib Ġ{ bl o ĠBI BI Ġe ee Ġe ee ĠO EE ĠLI ĠO e Ġe ee Ġe e Ġe ae Ġby ĠOb Ġa 2 le 2 Ob ke ĠLe le ĠI e Ġ| Ġbid ĠBi B Ġfe ĠA OD Ġ| ĠJ s ĠOF Ġ| Ġ| Ġb Y ĠO IE ĠL dl k Ġle ĠE fe Ġa ible ĠB ED DE Yo ĠLE IA ĠQU A Ġle ) Ġ> Ġ/ ĠDK ĠLa IZ LO Ġ{ PS ĠB OS Ġ= | Ġ| ĠH ED ĠEl le ĠIB ID ) Ġl M alle Ġbid ĠRA cd bo | ĠR ds d he ] ĠB boy ĠBo ake Ġ[ le l Ġtel ĠAce ĠÂ© ĠHB ĠM OM ) Ġf od el ile ĠB je 2 eb ĠâĢ ľ fen . Ġled } Ġo Us Ġal ĠI H lt z Ġ[ RE O le ĠB iled e | ĠYa ĠLife aye ) Ġ2 Ġa ĠB ENG Ġsn l Ġ[ Be > Ġheld ) ĠLub ĠPalo Ġf ite le ĠB 4 a N % e Ġ| b Ġf te 214 il Ġa Ġ|",
+      "region_count": 451,
+      "runtime_sec": 14.305240869522095,
+      "error": null,
+      "raw_output": {
+        "total_tokens": 451,
+        "unk_tokens": 0,
+        "unk_ratio": 0.0,
+        "bengali_failure_note": "0/451 tokens = [UNK] (0.0%). Bengali outside vocab. Layout structure detection still valid."
+      },
+      "sample_regions": [
+        {
+          "text": "ĠS",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "_",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġe",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "i",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġeb",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "Ġ|",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "ĠDI",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "Z",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "ĠMe",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "ir",
+          "conf": 1.0,
+          "lang": "en"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "mean_confidence": {
+      "EasyOCR": {
+        "mean": 0.1147,
+        "min": 0.0004,
+        "max": 0.9873,
+        "interpretation": "LOW"
+      },
+      "GoogleVision": {
+        "mean": 0.8816,
+        "min": 0.4555,
+        "max": 0.9864,
+        "interpretation": "HIGH"
+      },
+      "LayoutLMv3": {
+        "mean": 0.8891,
+        "min": 0.0,
+        "max": 1.0,
+        "interpretation": "HIGH"
+      }
+    },
+    "bengali_char_ratio": {
+      "EasyOCR": {
+        "ratio": 0.8781,
+        "interpretation": "✅ GOOD (predominantly Bengali)"
+      },
+      "GoogleVision": {
+        "ratio": 0.8963,
+        "interpretation": "✅ GOOD (predominantly Bengali)"
+      },
+      "LayoutLMv3": {
+        "ratio": 0.0,
+        "interpretation": "❌ POOR (non-Bengali output)"
+      }
+    },
+    "cross_model_jaccard": {
+      "EasyOCR vs GoogleVision": {
+        "jaccard": 0.0361,
+        "shared_words": 11,
+        "interpretation": "❌ LOW AGREEMENT"
+      },
+      "EasyOCR vs LayoutLMv3": {
+        "jaccard": 0.009,
+        "shared_words": 3,
+        "interpretation": "❌ LOW AGREEMENT"
+      },
+      "GoogleVision vs LayoutLMv3": {
+        "jaccard": 0.0102,
+        "shared_words": 4,
+        "interpretation": "❌ LOW AGREEMENT"
+      }
+    },
+    "word_count_consistency": {
+      "per_model": {
+        "EasyOCR": 127,
+        "GoogleVision": 189,
+        "LayoutLMv3": 209
+      },
+      "cv": 0.1995,
+      "interpretation": "✅ CONSISTENT"
+    },
+    "confidence_stddev": {
+      "EasyOCR": {
+        "stddev": 0.2156,
+        "interpretation": "❌ HIGH variation"
+      },
+      "GoogleVision": {
+        "stddev": 0.084,
+        "interpretation": "✅ UNIFORM"
+      },
+      "LayoutLMv3": {
+        "stddev": 0.314,
+        "interpretation": "❌ HIGH variation"
+      }
+    },
+    "type_token_ratio": {
+      "EasyOCR": {
+        "ttr": 0.9621,
+        "unique": 127,
+        "total": 132,
+        "interpretation": "✅ GOOD diversity"
+      },
+      "GoogleVision": {
+        "ttr": 0.8363,
+        "unique": 189,
+        "total": 226,
+        "interpretation": "✅ GOOD diversity"
+      },
+      "LayoutLMv3": {
+        "ttr": 0.5012,
+        "unique": 209,
+        "total": 417,
+        "interpretation": "✅ GOOD diversity"
+      }
+    },
+    "consensus_words": {
+      "count": 3,
+      "words": [
+        "1",
+        "2",
+        "3"
+      ],
+      "note": "Words ALL models agree on — highest reliability"
+    }
+  }
+}

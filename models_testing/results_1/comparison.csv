@@ -1,0 +1,19 @@
+﻿Image,Model,Version,Regions,Avg Conf,Bengali Ratio,Runtime (s),Status
+20260116_184821.jpg,EasyOCR,Original,142,0.325,0.522,247.5,OK
+20260116_184821.jpg,EasyOCR,Preprocessed,105,0.255,0.789,239.9,✅
+20260116_184821.jpg,GoogleVision,Original,375,0.944,0.781,0.6,OK
+20260116_184821.jpg,GoogleVision,Preprocessed,367,0.901,0.772,0.6,✅
+20260116_184821.jpg,LayoutLMv3,Original,450,0.862,0.0,17.3,OK
+20260116_184821.jpg,LayoutLMv3,Preprocessed,249,0.759,0.0,13.1,✅
+20260116_184834.jpg,EasyOCR,Original,114,0.294,0.594,207.3,OK
+20260116_184834.jpg,EasyOCR,Preprocessed,89,0.192,0.912,193.9,✅
+20260116_184834.jpg,GoogleVision,Original,305,0.931,0.903,0.5,OK
+20260116_184834.jpg,GoogleVision,Preprocessed,264,0.851,0.934,0.6,✅
+20260116_184834.jpg,LayoutLMv3,Original,250,0.928,0.0,14.7,OK
+20260116_184834.jpg,LayoutLMv3,Preprocessed,131,0.87,0.0,11.2,✅
+20260116_184845.jpg,EasyOCR,Original,96,0.269,0.527,208.3,OK
+20260116_184845.jpg,EasyOCR,Preprocessed,41,0.115,0.878,201.2,✅
+20260116_184845.jpg,GoogleVision,Original,291,0.947,0.915,0.6,OK
+20260116_184845.jpg,GoogleVision,Preprocessed,275,0.882,0.896,0.5,✅
+20260116_184845.jpg,LayoutLMv3,Original,510,0.988,0.0,21.8,OK
+20260116_184845.jpg,LayoutLMv3,Preprocessed,451,0.889,0.0,14.3,✅

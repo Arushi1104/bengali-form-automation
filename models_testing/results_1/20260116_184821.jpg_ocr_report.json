@@ -1,0 +1,314 @@
+{
+  "image": "/content/in_out/preprocessed_forms/20260116_184821.jpg_preprocessed.png",
+  "models": {
+    "EasyOCR": {
+      "full_text": ":৯4সস-\n02  \n@প.\nসম্প্রদায়ভিত্তিক\n319\nমূল্যাস্কন তালিকা (CBAC)\n|/\nড্জেয:\nCommunit;ঠeট}\nBaseg Assessment Checklist (CRAC)\n171(7\n09[3\nতারিশঃ 4 ! য / 25\nআশা\nMPWIANM\nবনোঘ:\n884_'\n083:347\n4াwয়ার্ড\nবনদরদস Pস্\nডিসপ্মসম:\n/|`P>_32n)2\nউপবেস্স্র :\n229H>গ\n87\nয্যতিস্পত তম্য :\nPRCIUPEC: Tবফ\nKoztcl\nনাধ:\nPo7x\n7>ঈদ%\nপচৈর্প্য সেPয শর্ডঙ্ম্যন্য UrD\n#স:\n~voter IDct)\n> %\nTাহ্) ঘাড্য বিম\nচক্বখেহনে; #হ\n334> 4$\nহর় বিব্পশিবে:\nষৌন নয\nনৈিতেয়পবারেয় সদসাস্নান্য বিবরদা\nককমা:\n৩}যসসিনিচে ফেনটসাবে:\n31 3586 33 66\nবশামস স্টাদকচিত অকবতশশ্যাশায় পেনপিন\nবাদসবপনে কিয়াবশাপ ব্সায সযানো এেনেোদন\nঘমি হ্যী; পরা কাে নিদিষঠকা [\n4০ য:\nএযোত্য পরিসা\nWrits\nযা়া দাস দিন\nSd\"\n১\nআপনা বক়স কত?\n৩ ২১ বৎসর\nশে দৃর্ণবম পর্য্ব)\n৩০-৩১ বৎসয\n৪০-৪১ বৎসর\n৫০-৫১ বংসর\nসপমচ্ণৃব্ন\n>\n৬০ বৎসা\nদমে অবযকদবে\n১৯াও ফ০াও\nমতো শৌয়াবিইন তাযাবত্রব্য সেেসফম?\nআাপে ক্বনও যবহাা বাঙ্স?\nসপমকি র্েব মদ্য পন ফনো?\nনা\nহ্যা\n৪. কোবয়ো\nযপ (সেমফ তে)\n৮০\nঝোশিবাকাম\n৮১-১১ শোষি যাকম\n১০ সোষি বাবা\n১০\nস্েবিি ৩া মধিব\n১১ ১০০ সৌযি বাকম\n১০০\nসৌেযি এতধব\n43\nTুনতয১০\nমিমিট সব্বর শারঠিব\nশর্যকপাপ আপনিবিকনে?\nসাতাহে যায় ১০ মিমিট\nসাাহে স০ ঘিন্ট\n৬ আপ্মা পরবারে কাও ( সাপনায ম সববা\nI}\nবাবা জববা\nতাহবেন) উচ্চ বফচাব বয়ুযএয\nসদবোগো ইডিহস বয়েTে ০ি?\nযাট নঘব\nফোমসো ্চেও8 তদ কোগইহেোবদলে দচজ যতাকযাতেহবে }\nশোনোঘা্িস8- এা উবা গোেয় থাকদে সেই যক্ষিব এম সি ডি ফুসিথাকাতে পায়ে @বং\nসপ্রবিকা বিতে হবে/\nসেক্েযেসেই যা্গিবে খাগয উপকেস্ত্র এম সি ডি; মিবসে উপমিতিতে\na0aয ৩০\nCort4\nস]ধা4\nবর্মHনাব :\nচুi uimস\nসচনি খৈনো)\nদিব্ে):\nঋষি ফ্যারে\nসা",
+      "region_count": 105,
+      "runtime_sec": 239.87186360359192,
+      "error": null,
+      "raw_output": {
+        "regions": 105
+      },
+      "sample_regions": [
+        {
+          "text": ":৯4সস-",
+          "conf": 0.10688811307061823,
+          "lang": "mixed"
+        },
+        {
+          "text": "02  ",
+          "conf": 0.36802892012911664,
+          "lang": "en"
+        },
+        {
+          "text": "@প.",
+          "conf": 0.1371099062873698,
+          "lang": "mixed"
+        },
+        {
+          "text": "সম্প্রদায়ভিত্তিক",
+          "conf": 0.6211617291147112,
+          "lang": "bn"
+        },
+        {
+          "text": "319",
+          "conf": 0.8863121983616358,
+          "lang": "en"
+        },
+        {
+          "text": "মূল্যাস্কন তালিকা (CBAC)",
+          "conf": 0.56733758491392,
+          "lang": "bn"
+        },
+        {
+          "text": "|/",
+          "conf": 0.24967408038531075,
+          "lang": "en"
+        },
+        {
+          "text": "ড্জেয:",
+          "conf": 0.04825299065546566,
+          "lang": "bn"
+        },
+        {
+          "text": "Communit;ঠeট}",
+          "conf": 0.0993505895735639,
+          "lang": "mixed"
+        },
+        {
+          "text": "Baseg Assessment Checklist (CRAC)",
+          "conf": 0.750815423019343,
+          "lang": "en"
+        }
+      ]
+    },
+    "GoogleVision": {
+      "full_text": "Pattent\nca. Corniy\nসাধারণ তথ্য :\n002/150\n202500819\nসম্প্রদায়ভিত্তিক মূল্যাঙ্কন তালিকা (CBAC)\nCommunity Based Assessment Checklist (CBAC)\n10 - 202500263\nআশা কর্মীর নাম :\na Begum\nMPW/ANM কমর নাম : 'Nipasinha\nগ্রাম ওয়ার্ড: Bahuchur par\nHP -\nতারিখঃ713125\nউপকেন্দ্রঃ Ke Hour'a sli\nPHC/UPHC: Poker kandi\nআয়ুৰ ডিসপেনসারি :\nব্যক্তিগত তথ্য :\nনামঃ\nTPM: 56\n:\nान\nRahima Begu\nR\nএই ব্যক্তির নিচে কোনটি আছে:\nকোন পরিচয়পত্র (আধার কার্ড/অন্যান্য UID - voter ID etc.)\n882769734578\nBeqam khatzen\nদৃশ্যমান ত্রুটি/পরিচিত অক্ষমতা / শয্যাশায়ী/দৈনন্দিন\nজীবনযাপনের ক্রিয়াকলাপ করার সমর্থনের প্রয়োজন\nরাজ্য স্বাস্থ্য বিমা আঁচনি (হা/না), যদি হয় বিবরণ দিবেন :\nফোন নং (নিজের/পরিবারের সদস্য/অন্যান্য বিবরণ দিবেন) :\n8135063366\nযদি হ্যাঁ, দয়া করে নির্দিষ্ট করুন ।\nNo : ঝুঁকি মূল্যায়ণ\nপ্রশ্ন\n০-২১ বৎসর\n১. আপনার বয়স কত? (সম্পূর্ণ বছর পর্যন্ত)\n৩০-৩১ বৎসর\n৪০-৪৯ বৎসর\n৫০-৫৯ বৎসর\n> ৬০ বৎসর\n২. আপনি কি ধূমপান করেন অথবা গুটকা যা খৈনির\nমতো ধোঁয়াবিহীন তামাকদ্রব্য সেবন করেন?\nপরিসর\nপ্রযোজ্য পরিসর\nযাত্রা দাগ দিন\nWrite\nScore/\n0\n3\nকখনও কখনও\nU\nআগে কখনও ব্যবহার করতেন?\nরোজ\n1.\nরোজ মদ্য পান করেন?\nन\nशो\nB. কোমরের মাপ (সেঃমিঃ তে)\nমহিলা\nপুরুষ\n৮০ সেঃমিঃ বা কম\n১০ সেঃমিঃ বা কম\n0\n৮১-৯১ সেঃমিঃ বা কম\n১১-১০০ সেঃমিঃ বা কম\n১০০ সেঃমিঃ এর অধিক\n(5)\n৫. এক সাপ্তাহে ন্যূনতম ১৫০ মিনিট সময় শারীরিক\nকার্যকলাপ আপনি কি করেন?\n১০ সেঃমিঃ এর অধিক\nএক সাপ্তাহে প্রায় ১৫০ মিনিট\nএক সাপ্তাহে ১৫০ মিনিট থেকে কম\n৬. আপনার পরিবারের কারও ( আপনার মা অথবা\nৰাৰা অথবা তাই বোন) উচ্চ রক্তচাপ বহুমুত্র এবং\nহৃদরোগের ইতিহাস রয়েছে কি?\nনা\nशो\nমোট নম্বর\n-\nব্যক্তির স্কোর ৪ – এর কম বা বেশী যাই হোক না কেন, এন. সি. ডি. পরীক্ষা করাতে হবে।\n0\n0\n3\nকোনো ব্যক্তির ৪ - এর উপর স্কোর থাকলে সেই ব্যক্তির এন. সি. ডি. ঝুঁকি থাকতে পারে এবং সে ক্ষেত্রে সেই ব্যক্তিকে স্বাস্থ্য উপকেন্দ্রে এন. সি. ডি. দিবসে উপস্থিতিতে\nঅগ্রাধিকার দিতে হবে।",
+      "region_count": 367,
+      "runtime_sec": 0.5685770511627197,
+      "error": null,
+      "raw_output": {
+        "pages": 1,
+        "detected_languages": [
+          {
+            "language": "bn",
+            "confidence": 0.77723914
+          },
+          {
+            "language": "en",
+            "confidence": 0.07183748
+          },
+          {
+            "language": "as",
+            "confidence": 0.040472385
+          },
+          {
+            "language": "hr",
+            "confidence": 0.011054942
+          },
+          {
+            "language": "fr",
+            "confidence": 0.0065742084
+          }
+        ]
+      },
+      "sample_regions": [
+        {
+          "text": "Pattent",
+          "conf": 0.79170275,
+          "lang": "en"
+        },
+        {
+          "text": "ca.",
+          "conf": 0.79170275,
+          "lang": "en"
+        },
+        {
+          "text": "Corniy",
+          "conf": 0.79170275,
+          "lang": "en"
+        },
+        {
+          "text": "সাধারণ",
+          "conf": 0.9380993,
+          "lang": "bn"
+        },
+        {
+          "text": "তথ্য",
+          "conf": 0.9380993,
+          "lang": "bn"
+        },
+        {
+          "text": ":",
+          "conf": 0.9380993,
+          "lang": "en"
+        },
+        {
+          "text": "002/150",
+          "conf": 0.9849164,
+          "lang": "en"
+        },
+        {
+          "text": "202500819",
+          "conf": 0.990774,
+          "lang": "en"
+        },
+        {
+          "text": "সম্প্রদায়ভিত্তিক",
+          "conf": 0.9734809,
+          "lang": "bn"
+        },
+        {
+          "text": "মূল্যাঙ্কন",
+          "conf": 0.9734809,
+          "lang": "bn"
+        }
+      ]
+    },
+    "LayoutLMv3": {
+      "full_text": "ĠIb 2 % ĠQ h ) ĠBle bh il icia Ġ229 P llo Q ĠK eb ĠâĢ ľ A Ġe j ĠWE ĠID w A ĠM l k ĠDA I ĠN d ĠBle ) ĠHD ) Ġbed ĠBI ĠB alle ĠQ PP : ĠIB ĠâĢ ľ A ĠâĢ ĺ el ĠâĢ ĺ Ly ĠB AA > ĠBle ) ĠL ael , Ġl v ) ĠBl a ĠBO Ġ~ Ġ8 ĠBA IS Ġ[ tele Ġ99 EE VC GE ĠTS Ġ- âĢĶ Ġ( eb b ) Ġj abs bd | Ġf he | ft ol ov ile ble ĠBE 2 IDE | \\ o / S ia 2 e }) Ġd he Ġble ) Ġpo e Ġad ĠGe a ĠE 57 ĠSe Ġ% Ġp Ġv ĠQi ug ay Ġ: Ġ( 332 Ġpa ĠJJ OA âĢĶ ĠTD Ġfe if iet a / Ġ9 d ĠB th lia ) ĠPlate Ġail is ĠM ny v \\ | Ġy ĠP UL P ĠO TA Ġ+ Ġr it Ġ| Ġa a Ġ| Ġe ek ĠSr ) Ġ5 Ġ/ Ġf ite e o ĠSIG Ġ00 ĠGG 0 e ĠâĢĶ OT Ġ( OV D ) ĠIS IP Pe Y O Ġw s U iss ess y Ġpes eg ĠAj ran ura 0 +) Ġ( Q VA O ) ĠJ dl olla Ġbee Ġ| fl of e Ġb Al ats | Ġh les le ĠAre ) ĠTD Ġ| Ġbi 2 ĠO O Ġsear Ġo S Ġ2 o ĠC _ yp wo } Ġp v Ġf F Ġ\\ Ġco",
+      "region_count": 249,
+      "runtime_sec": 13.078944683074951,
+      "error": null,
+      "raw_output": {
+        "total_tokens": 249,
+        "unk_tokens": 0,
+        "unk_ratio": 0.0,
+        "bengali_failure_note": "0/249 tokens = [UNK] (0.0%). Bengali outside vocab. Layout structure detection still valid."
+      },
+      "sample_regions": [
+        {
+          "text": "ĠIb",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "2",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "%",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "ĠQ",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "h",
+          "conf": 0.0,
+          "lang": "en"
+        },
+        {
+          "text": ")",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "ĠBle",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "bh",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "il",
+          "conf": 1.0,
+          "lang": "en"
+        },
+        {
+          "text": "icia",
+          "conf": 1.0,
+          "lang": "en"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "mean_confidence": {
+      "EasyOCR": {
+        "mean": 0.2545,
+        "min": 0.0032,
+        "max": 0.9999,
+        "interpretation": "LOW"
+      },
+      "GoogleVision": {
+        "mean": 0.9008,
+        "min": 0.3767,
+        "max": 0.9908,
+        "interpretation": "HIGH"
+      },
+      "LayoutLMv3": {
+        "mean": 0.759,
+        "min": 0.0,
+        "max": 1.0,
+        "interpretation": "MEDIUM"
+      }
+    },
+    "bengali_char_ratio": {
+      "EasyOCR": {
+        "ratio": 0.7892,
+        "interpretation": "✅ GOOD (predominantly Bengali)"
+      },
+      "GoogleVision": {
+        "ratio": 0.7716,
+        "interpretation": "✅ GOOD (predominantly Bengali)"
+      },
+      "LayoutLMv3": {
+        "ratio": 0.0,
+        "interpretation": "❌ POOR (non-Bengali output)"
+      }
+    },
+    "cross_model_jaccard": {
+      "EasyOCR vs GoogleVision": {
+        "jaccard": 0.0786,
+        "shared_words": 33,
+        "interpretation": "❌ LOW AGREEMENT"
+      },
+      "EasyOCR vs LayoutLMv3": {
+        "jaccard": 0.008,
+        "shared_words": 3,
+        "interpretation": "❌ LOW AGREEMENT"
+      },
+      "GoogleVision vs LayoutLMv3": {
+        "jaccard": 0.0109,
+        "shared_words": 4,
+        "interpretation": "❌ LOW AGREEMENT"
+      }
+    },
+    "word_count_consistency": {
+      "per_model": {
+        "EasyOCR": 230,
+        "GoogleVision": 223,
+        "LayoutLMv3": 147
+      },
+      "cv": 0.1879,
+      "interpretation": "✅ CONSISTENT"
+    },
+    "confidence_stddev": {
+      "EasyOCR": {
+        "stddev": 0.2726,
+        "interpretation": "❌ HIGH variation"
+      },
+      "GoogleVision": {
+        "stddev": 0.1202,
+        "interpretation": "⚠️  MODERATE"
+      },
+      "LayoutLMv3": {
+        "stddev": 0.4277,
+        "interpretation": "❌ HIGH variation"
+      }
+    },
+    "type_token_ratio": {
+      "EasyOCR": {
+        "ttr": 0.935,
+        "unique": 230,
+        "total": 246,
+        "interpretation": "✅ GOOD diversity"
+      },
+      "GoogleVision": {
+        "ttr": 0.736,
+        "unique": 223,
+        "total": 303,
+        "interpretation": "✅ GOOD diversity"
+      },
+      "LayoutLMv3": {
+        "ttr": 0.6652,
+        "unique": 147,
+        "total": 221,
+        "interpretation": "✅ GOOD diversity"
+      }
+    },
+    "consensus_words": {
+      "count": 0,
+      "words": [],
+      "note": "Words ALL models agree on — highest reliability"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+﻿model,config,type,avg_confidence_across_images
+PaddleOCR,default,preprocessed,0.65
+Tesseract_ben,eng,preprocessed,68.82
+Tesseract_ben,only,preprocessed,68.66
+Tesseract_psm,11,preprocessed,45.39
+Tesseract_psm,3,preprocessed,68.82
+Tesseract_psm,6,preprocessed,43.71
+TrOCR,trocr-large-printed,preprocessed,45.4
+PaddleOCR,default,raw,0.66
+Tesseract_ben,eng,raw,57.5
+Tesseract_ben,only,raw,58.82
+Tesseract_psm,11,raw,45.48
+Tesseract_psm,3,raw,57.5
+Tesseract_psm,6,raw,41.27
+TrOCR,trocr-large-printed,raw,41.46
