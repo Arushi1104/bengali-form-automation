@@ -1,0 +1,28 @@
+model:
+  backend: vlm
+  name: qwen3_vl_4b
+  pretrained: Qwen/Qwen3-VL-4B-Instruct
+  hf_class: Qwen3VLForConditionalGeneration
+  quantization: 4bit  # 4bit | 8bit | none
+  precision: auto
+  min_pixels: 200704
+  max_pixels: 1003520
+  max_length: 4096
+  gradient_checkpointing: true
+  prompt_hints: true
+  lora: {r: 16, alpha: 32, dropout: 0.05, language_model_only: true,
+         target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+  decoding:
+    num_beams: 1
+    max_new_tokens: null
+
+training:
+  epochs: 8
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.05
+  batch_size: 1
+  grad_accum: 8
+  weight_decay: 0.0
+  precision: auto
+  optimizer: adamw

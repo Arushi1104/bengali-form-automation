@@ -1,0 +1,25 @@
+model:
+  backend: vlm
+  name: mineru2_5
+  pretrained: opendatalab/MinerU2.5-2509-1.2B
+  hf_class: Qwen2VLForConditionalGeneration
+  trust_remote_code: true
+  quantization: none
+  precision: auto
+  min_pixels: 200704
+  max_pixels: 1003520
+  max_length: 4096
+  gradient_checkpointing: true
+  prompt_hints: true
+  lora: {r: 16, alpha: 32, dropout: 0.05, language_model_only: true,
+         target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+  decoding: {num_beams: 1, max_new_tokens: null}
+
+training:
+  epochs: 8
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.05
+  batch_size: 1
+  grad_accum: 8
+  precision: auto

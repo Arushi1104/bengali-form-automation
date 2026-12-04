@@ -1,0 +1,53 @@
+project:
+  work_dir: /content/drive/MyDrive/cbac_runs  # >>> CHANGE HERE: manifest, cache, checkpoints, reports
+
+schema: schema/cbac_schema.yaml
+
+data:
+  sources:
+    - name: batch1
+      type: table_folders
+      table: /content/drive/MyDrive/forms/CBAC_Bengali_Project/bengali_cbac_dataset.xlsx  # >>> CHANGE HERE
+      images_root: /content/drive/MyDrive/forms/CBAC_Bengali_Project/person_images  # >>> CHANGE HERE
+      sheet: null
+      header_row: 1
+      match_by: name  # name | exact | contains | index
+      match_field: patient_name
+      fuzzy_cutoff: 0.85
+    # - name: reviewed
+    #   type: json_folders
+    #   root: /content/drive/MyDrive/cbac_runs/reviewed
+  page_count_mismatch: skip
+  cache_images: true
+  cache_max_side: 2048
+  preprocess:
+    exif_transpose: true
+    autocontrast: false
+
+split:
+  ratios: {train: 0.6, val: 0.2, test: 0.2}
+  seed: 42
+  freeze_existing: true
+  new_data_to: null
+
+training:
+  seed: 42
+  resume: true
+  num_workers: 2
+  selection_metric: field_accuracy_non_null
+  eval_every: 1
+  early_stopping_patience: 3
+  augment: 1.0
+  max_grad_norm: 1.0
+  save_last: true
+
+inference:
+  batch_size: 3
+  low_confidence_threshold: 0.80
+  apply_conditional_nulls: false
+
+evaluation:
+  bootstrap: 1000
+
+review:
+  output_dir: null

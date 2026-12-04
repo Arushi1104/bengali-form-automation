@@ -1,0 +1,114 @@
+name: cbac_bengali_v1
+document: Bengali CBAC (Community Based Assessment Checklist) health screening form
+instructions: Printed text is Bengali; handwritten answers are mostly English letters or digits.
+num_pages: 3
+
+fields:
+  - {key: form_id,          page: 1, type: identifier, excel: ["S no."], desc: "handwritten number at the very top left of the page, e.g. 202601036"}
+  - {key: date,             page: 1, type: date,       excel: ["Date"], desc: "date written at the top right"}
+  - {key: self_screening,   page: 1, type: binary,     excel: ["yes/no", "self screening"], desc: "Yes or No"}
+  - {key: screening_type,   page: 1, type: categorical, excel: ["oral/breast"], allowed: ["oral", "breast", "both"], desc: "oral, breast or both"}
+  - {key: asha_name,        page: 1, type: free_text,  excel: ["Name of ASHA"], desc: "name of the ASHA worker"}
+  - {key: mpw_anm_name,     page: 1, type: free_text,  excel: ["Name of MPW/ANM"], desc: "name of the MPW/ANM worker"}
+  - {key: ayush_dispensary, page: 1, type: free_text,  excel: ["AYUSH dispensary"], desc: "AYUSH dispensary value"}
+  - {key: village_ward,     page: 1, type: free_text,  excel: ["Village/Ward"], desc: "village or ward"}
+  - {key: sub_center,       page: 1, type: free_text,  excel: ["Sub Center"], desc: "sub centre name"}
+  - {key: phc_uphc,         page: 1, type: free_text,  excel: ["PHC/UPHC"], desc: "PHC or UPHC name"}
+  - {key: patient_name,     page: 1, type: free_text,  excel: ["Name"], desc: "patient name"}
+  - {key: age,              page: 1, type: numeric,    excel: ["Age"], range: [0, 120], desc: "age in years"}
+  - {key: sex,              page: 1, type: categorical, excel: ["Sex"], allowed: ["M", "F"],
+     aliases: {"male": "M", "m": "M", "female": "F", "f": "F"}, desc: "M or F"}
+  - {key: address,          page: 1, type: free_text,  excel: ["Address"], desc: "address as written"}
+  - {key: disability,       page: 1, type: binary,
+     excel: ["Does this person have any of the following: Visible defect/known disability/Bed ridden/require support for Activities of Daily Living"], desc: "Yes or No"}
+  - {key: disability_details, page: 1, type: free_text, excel: ["If yes, please specify (disability)"], desc: "details if disability is Yes, else null"}
+  - {key: identifier,       page: 1, type: identifier, excel: ["Any Identifier (Aadhar Card/ any other UID –voter ID etc.)"], desc: "Aadhaar or other UID number"}
+  - {key: insurance_scheme, page: 1, type: binary,     excel: ["State Health Insurance Scheme : Yes/No"], desc: "Yes or No"}
+  - {key: insurance_details, page: 1, type: free_text, excel: ["If yes, specify : (insurance)"], desc: "details if insured, else null"}
+  - {key: telephone,        page: 1, type: identifier, excel: ["Telephone No."], pattern: "^\\d{10}$", desc: "phone number"}
+  - {key: telephone_type,   page: 1, type: categorical, excel: ["(self/family member/other – specify details): (telephone no)"],
+     desc: "self, family member or other"}
+  - {key: part_a_q1_score,  page: 1, type: numeric, excel: ["1. What is your age? ( in complete years )"], range: [0, 4], desc: "number in the rightmost Write Score column for Q1 (not the circled option)"}
+  - {key: part_a_q2_score,  page: 1, type: numeric, excel: ["2. Do you smoke or consume smokeless products such as gutka or khaini ?"], range: [0, 2], desc: "Write Score column, Q2"}
+  - {key: part_a_q3_score,  page: 1, type: numeric, excel: ["3. Do you consume a alcohol daily"], range: [0, 1], desc: "Write Score column, Q3"}
+  - {key: part_a_q4_score,  page: 1, type: numeric, excel: ["4. Measurement of waist (in cm)"], range: [0, 2], desc: "Write Score column, Q4"}
+  - {key: part_a_q5_score,  page: 1, type: numeric,
+     excel: ["5. Do you undertake any physical activities for minimum of 150 minutes in a week? (Daily minimum 30 minutes per day – Five days a week)"], range: [0, 1], desc: "Write Score column, Q5"}
+  - {key: part_a_q6_score,  page: 1, type: numeric,
+     excel: ["6. Do you have a family history (any one of your parents or siblings) of high blood pressure, diabetes and heart disease?"], range: [0, 2], desc: "Write Score column, Q6"}
+  - {key: part_a_total,     page: 1, type: numeric, excel: ["Total Score"], occurrence: 1, range: [0, 12], desc: "total score at the bottom of Part A"}
+
+  - {key: shortness_of_breath,       page: 2, type: binary, excel: ["Shortness of breath (difficulty in breathing)"]}
+  - {key: cough_more_than_2_weeks,   page: 2, type: binary, excel: ["Coughing more than 2 weeks*"]}
+  - {key: blood_in_sputum,           page: 2, type: binary, excel: ["Blood in sputum*"]}
+  - {key: fever_more_than_2_weeks,   page: 2, type: binary, excel: ["Fever for > 2 weeks"]}
+  - {key: loss_of_weight,            page: 2, type: binary, excel: ["Loss of weight*"]}
+  - {key: night_sweats,              page: 2, type: binary, excel: ["Night Sweats *"]}
+  - {key: taking_anti_tb_drugs,      page: 2, type: binary, excel: ["Are you currently taking anti-TB drugs**"]}
+  - {key: family_member_tb,          page: 2, type: binary, excel: ["Anyone in family currently suffering from TB**"]}
+  - {key: history_of_tb,             page: 2, type: binary, excel: ["History of TB*"]}
+  - {key: ulceration_palm_sole,      page: 2, type: binary, excel: ["Recurrent ulceration on palm or sole"]}
+  - {key: tingling_palm_sole,        page: 2, type: binary, excel: ["Recurrent tingling on palm(s) or sole (s)"]}
+  - {key: cloudy_blurred_vision,     page: 2, type: binary, excel: ["Cloudy or blurred vision"]}
+  - {key: difficulty_reading,        page: 2, type: binary, excel: ["Difficulty in reading"]}
+  - {key: pain_in_eyes,              page: 2, type: binary, excel: ["Pain in eyes lasting for more than a week"]}
+  - {key: redness_in_eyes,           page: 2, type: binary, excel: ["Redness in eyes lasting for more than a week"]}
+  - {key: difficulty_hearing,        page: 2, type: binary, excel: ["Difficulty in hearing"]}
+  - {key: history_of_fits,           page: 2, type: binary, excel: ["History of fits"]}
+  - {key: difficulty_opening_mouth,  page: 2, type: binary, excel: ["Difficulty in opening mouth"]}
+  - {key: ulcers_in_mouth,           page: 2, type: binary, excel: ["Any ulcers in mouth that has not healed in two weeks"]}
+  - {key: growth_in_mouth,           page: 2, type: binary, excel: ["Any growth in mouth that has not healed in two weeks"]}
+  - {key: white_red_patch_mouth,     page: 2, type: binary, excel: ["Any white or red patch in mouth that has not healed in two weeks."]}
+  - {key: pain_while_chewing,        page: 2, type: binary, excel: ["Pain while chewing"]}
+  - {key: change_in_voice,           page: 2, type: binary, excel: ["Any change in the tone of your voice"]}
+  - {key: hypopigmented_patch,       page: 2, type: binary, excel: ["Any hypopigmented patch(es) or discoloured lesion(s) with loss of sensation"]}
+  - {key: thickened_skin,            page: 2, type: binary, excel: ["Any thickened skin"]}
+  - {key: nodules_on_skin,           page: 2, type: binary, excel: ["Any nodules on skin"]}
+  - {key: recurrent_numbness_palm_sole, page: 2, type: binary, excel: ["Recurrent numbness on palm(s) or sole(s)"]}
+  - {key: clawing_of_fingers,        page: 2, type: binary, excel: ["Clawing of fingers in hands and/or feet"]}
+  - {key: tingling_numbness_hands_feet, page: 2, type: binary, excel: ["Tingling and numbness in hands and/or feet"]}
+  - {key: inability_to_close_eyelid, page: 2, type: binary, excel: ["Inability to close eyelid"]}
+  - {key: difficulty_holding_objects, page: 2, type: binary, excel: ["Difficulty in holding objects with hands/fingers"]}
+  - {key: weakness_in_feet,          page: 2, type: binary, excel: ["Weakness in feet that cause difficultly in walking"]}
+  - {key: women_lump_in_breast,      page: 2, type: binary, excel: ["Lump in the breast"]}
+  - {key: women_blood_discharge_nipple, page: 2, type: binary, excel: ["Blood stained discharge from the nipple"]}
+  - {key: women_change_breast_shape, page: 2, type: binary, excel: ["Change in shape and size of breast"]}
+  - {key: women_bleeding_between_periods, page: 2, type: binary, excel: ["Bleeding between periods"]}
+  - {key: women_bleeding_after_menopause, page: 2, type: binary, excel: ["Bleeding after menopause"]}
+  - {key: women_bleeding_after_intercourse, page: 2, type: binary, excel: ["Bleeding after intercourse"]}
+  - {key: women_foul_vaginal_discharge, page: 2, type: binary, excel: ["Foul smelling vaginal discharge"]}
+  - {key: elderly_unsteady_walking,  page: 2, type: binary, excel: ["Feeling unsteady while standing or walking"]}
+  - {key: elderly_physical_disability, page: 2, type: binary, excel: ["Suffering from and physical disability that restricts movement"]}
+  - {key: elderly_needs_help_daily_activities, page: 2, type: binary,
+     excel: ["Needing help from others to perform everyday activities such as eating, getting dressed, grooming, bathing, walking, or using the toilet"]}
+  - {key: elderly_forgets_names_address, page: 2, type: binary, excel: ["Forgetting names of your near ones one your own home address"]}
+
+  - {key: copd_fuel_crop_residue,    page: 3, type: binary, excel: ["Crop Residue"]}
+  - {key: copd_fuel_cow_dung,        page: 3, type: binary, excel: ["Cow dung cake"]}
+  - {key: copd_fuel_coal,            page: 3, type: binary, excel: ["Coal"]}
+  - {key: copd_fuel_kerosene,        page: 3, type: binary, excel: ["Kerosene"]}
+  - {key: copd_fuel_lpg,             page: 3, type: binary, excel: ["LPG"]}
+  - {key: copd_occupational_crop_burning, page: 3, type: binary, excel: ["Crop residue burning"]}
+  - {key: copd_occupational_garbage_burning, page: 3, type: binary, excel: ["burning of garbage -leaves"]}
+  - {key: copd_occupational_industry, page: 3, type: binary,
+     excel: ["working in industries with smoke, gas and dust exposure such as brick kilns and glass factories etc."]}
+  - {key: phq2_q1_score, page: 3, type: numeric, excel: ["1. Little interest or pleasure in doing things ?"], range: [0, 3], desc: "score 0-3 circled for PHQ-2 question 1"}
+  - {key: phq2_q2_score, page: 3, type: numeric, excel: ["2. Feeling down, depressed or hopeless?"], range: [0, 3], desc: "score 0-3 circled for PHQ-2 question 2"}
+  - {key: phq2_total,    page: 3, type: numeric, excel: ["Total Score"], occurrence: 2, range: [0, 6], desc: "total PHQ-2 score"}
+  - {key: swallowing_difficulty,    page: 3, type: binary, excel: ["Difficulty in swallowing/ foreign body sensation"]}
+  - {key: bleeding_natural_orifice, page: 3, type: binary, excel: ["Bleeding from any natural orifice cough/urine/stool"]}
+  - {key: loose_motion_stool_difficulty, page: 3, type: binary, excel: ["persisting loose motion/ difficulty to pass stool"]}
+
+checks:
+  - {name: part_a_total_matches_items, kind: sum, target: part_a_total,
+     terms: [part_a_q1_score, part_a_q2_score, part_a_q3_score, part_a_q4_score, part_a_q5_score, part_a_q6_score]}
+  - {name: phq2_total_matches_items, kind: sum, target: phq2_total, terms: [phq2_q1_score, phq2_q2_score]}
+
+conditional_nulls:
+  - when: {field: sex, in: ["M"]}
+    fields: [women_lump_in_breast, women_blood_discharge_nipple, women_change_breast_shape,
+             women_bleeding_between_periods, women_bleeding_after_menopause,
+             women_bleeding_after_intercourse, women_foul_vaginal_discharge]
+  - when: {field: age, lt: 60}
+    fields: [elderly_unsteady_walking, elderly_physical_disability,
+             elderly_needs_help_daily_activities, elderly_forgets_names_address]

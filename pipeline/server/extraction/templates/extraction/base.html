@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}FormNet{% endblock %}</title>
+{% block head %}{% endblock %}
+<style>
+:root{--b:#d9dde3;--bg:#f6f7f9;--fg:#1d2330;--mut:#667085;--acc:#1f6feb;--ok:#1a7f37;--warn:#b54708;--bad:#c4320a}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+header{background:#fff;border-bottom:1px solid var(--b);padding:10px 20px;display:flex;gap:18px;align-items:center}
+header b{font-size:16px;margin-right:12px}header a{color:var(--fg);text-decoration:none}header a:hover{color:var(--acc)}
+header form{margin-left:auto}main{padding:20px;max-width:1500px;margin:auto}
+.card{background:#fff;border:1px solid var(--b);border-radius:8px;padding:16px;margin-bottom:16px}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--b);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#fafbfc;font-weight:600}input[type=text],input[type=password],select,textarea{width:100%;padding:6px 8px;border:1px solid var(--b);border-radius:6px;font:inherit}
+button,.btn{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:7px 14px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+button.sec,.btn.sec{background:#fff;color:var(--fg);border:1px solid var(--b)}button.link{background:none;color:var(--fg);padding:0}
+.st{padding:2px 8px;border-radius:10px;font-size:12px;background:#eef}.st.reviewed,.st.succeeded{background:#dcfce7}.st.failed{background:#fee4e2}
+.st.extracted{background:#fef0c7}.st.processing,.st.running{background:#e0eaff}
+.msg{padding:10px 14px;border-radius:6px;margin-bottom:12px;background:#e0eaff}.msg.success{background:#dcfce7}.msg.error{background:#fee4e2}
+.flag{color:var(--bad);font-size:12px}.mut{color:var(--mut)}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.pages img{width:100%;border:1px solid var(--b);border-radius:6px;margin-bottom:10px}
+tr.flagged{background:#fff6ed}tr.corr td input{border-color:var(--ok)}pre{white-space:pre-wrap;background:#0d1117;color:#e6edf3;padding:12px;border-radius:6px;max-height:600px;overflow:auto}
+.stats{display:flex;gap:12px;flex-wrap:wrap}.stats div{background:#fff;border:1px solid var(--b);border-radius:8px;padding:10px 16px;min-width:120px}
+.stats b{display:block;font-size:22px}
+</style>
+</head>
+<body>
+<header>
+  <b>FormNet</b>
+  {% if user.is_authenticated %}
+  <a href="{% url 'dashboard' %}">Dashboard</a><a href="{% url 'upload' %}">Upload</a><a href="{% url 'document-list' %}">Documents</a>
+  {% if user.is_staff %}<a href="{% url 'model-list' %}">Models</a><a href="{% url 'training-list' %}">Training</a><a href="{% url 'admin:index' %}">Admin</a>{% endif %}
+  <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="link">Log out ({{ user.get_username }})</button></form>
+  {% endif %}
+</header>
+<main>
+{% for m in messages %}<div class="msg {{ m.tags }}">{{ m }}</div>{% endfor %}
+{% block content %}{% endblock %}
+</main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+model:
+  backend: seq2seq
+  name: donut
+  pretrained: naver-clova-ix/donut-base
+  image_size: [1280, 960]
+  max_target_tokens: 1024
+  gradient_checkpointing: true
+  decoding:
+    constrained: true
+    num_beams: 1
+    max_value_tokens: 48
+    max_short_value_tokens: 20
+
+training:
+  epochs: 20
+  lr: 3.0e-5
+  scheduler: cosine
+  warmup_ratio: 0.05
+  batch_size: 1
+  grad_accum: 8
+  weight_decay: 0.01
+  precision: auto

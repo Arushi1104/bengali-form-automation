@@ -1,0 +1,19 @@
+{% extends "extraction/base.html" %}
+{% block content %}
+<div class="card">
+<form method="get" style="display:flex;gap:10px;align-items:end">
+  <label style="flex:1">Search external ID<input type="text" name="q" value="{{ params.q }}"></label>
+  <label>Status<select name="status"><option value="">all</option>{% for s in statuses %}<option {% if params.status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+  <label><input type="checkbox" name="flagged" value="1" {% if params.flagged %}checked{% endif %}> flagged only</label>
+  <button>Filter</button>
+  <a class="btn sec" href="{% url 'export' %}?{{ request.GET.urlencode }}">CSV</a>
+  <a class="btn sec" href="{% url 'export' %}?file=xlsx&{{ request.GET.urlencode }}">Excel</a>
+</form>
+</div>
+<div class="card">
+{% include "extraction/_doc_table.html" with docs=page.object_list %}
+<p>{% if page.has_previous %}<a href="?{{ request.GET.urlencode }}&page={{ page.previous_page_number }}">← prev</a>{% endif %}
+Page {{ page.number }} / {{ page.paginator.num_pages }}
+{% if page.has_next %}<a href="?{{ request.GET.urlencode }}&page={{ page.next_page_number }}">next →</a>{% endif %}</p>
+</div>
+{% endblock %}

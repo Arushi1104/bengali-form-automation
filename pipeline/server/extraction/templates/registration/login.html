@@ -1,0 +1,13 @@
+{% extends "extraction/base.html" %}
+{% block content %}
+<div class="card" style="max-width:380px;margin:60px auto">
+<h2>Sign in</h2>
+<form method="post">{% csrf_token %}
+{% if form.errors %}<div class="msg error">Wrong username or password.</div>{% endif %}
+<p><label>Username<input type="text" name="username" autofocus></label></p>
+<p><label>Password<input type="password" name="password"></label></p>
+<input type="hidden" name="next" value="{{ next }}">
+<button>Sign in</button>
+</form>
+</div>
+{% endblock %}

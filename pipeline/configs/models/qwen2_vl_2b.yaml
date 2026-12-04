@@ -1,0 +1,24 @@
+model:
+  backend: vlm
+  name: qwen2_vl_2b
+  pretrained: Qwen/Qwen2-VL-2B-Instruct
+  hf_class: Qwen2VLForConditionalGeneration
+  quantization: 4bit
+  precision: auto
+  min_pixels: 200704
+  max_pixels: 1003520
+  max_length: 4096
+  gradient_checkpointing: true
+  prompt_hints: true
+  lora: {r: 16, alpha: 32, dropout: 0.05, language_model_only: true,
+         target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+  decoding: {num_beams: 1, max_new_tokens: null}
+
+training:
+  epochs: 8
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.05
+  batch_size: 1
+  grad_accum: 8
+  precision: auto

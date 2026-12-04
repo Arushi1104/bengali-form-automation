@@ -1,0 +1,7 @@
+<table><tr><th>#</th><th>External ID</th><th>Status</th><th>Flags</th><th>Model</th><th>Uploaded</th><th>Reviewed by</th></tr>
+{% for d in docs %}<tr>
+<td><a href="{% url 'document-detail' d.pk %}">{{ d.pk }}</a></td><td>{{ d.external_id|default:"—" }}</td>
+<td><span class="st {{ d.status }}">{{ d.status }}</span></td><td>{% if d.n_flags %}<span class="flag">{{ d.n_flags }}</span>{% else %}0{% endif %}</td>
+<td class="mut">{{ d.model_version.name|default:"—" }}</td><td>{{ d.created_at|date:"Y-m-d H:i" }}</td><td>{{ d.reviewed_by|default:"" }}</td>
+</tr>{% empty %}<tr><td colspan="7" class="mut">No documents.</td></tr>{% endfor %}
+</table>

@@ -1,0 +1,13 @@
+{% extends "extraction/base.html" %}
+{% block content %}
+<div class="card" style="max-width:640px">
+<h3>Upload a form</h3>
+{% if not active %}<p class="flag">No active model yet.</p>{% else %}
+<p class="mut">Model <b>{{ active.name }}</b> reads {{ active.num_pages }} page{{ active.num_pages|pluralize }} per form. Phone photos are fine.</p>
+<form method="post" enctype="multipart/form-data">{% csrf_token %}
+<p><label>External ID (patient / form number, optional)<input type="text" name="external_id"></label></p>
+{% for n in pages %}<p><label>Page {{ n }} <input type="file" name="page_{{ n }}" accept="image/*" required></label></p>{% endfor %}
+<button>Upload and extract</button>
+</form>{% endif %}
+</div>
+{% endblock %}

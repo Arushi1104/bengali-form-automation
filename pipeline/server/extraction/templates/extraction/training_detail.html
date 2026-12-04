@@ -1,0 +1,14 @@
+{% extends "extraction/base.html" %}
+{% block head %}{% if job.status == "queued" or job.status == "running" %}<meta http-equiv="refresh" content="5">{% endif %}{% endblock %}
+{% block content %}
+<div class="card">
+<h3>Training job {{ job.pk }} <span class="st {{ job.status }}">{{ job.status }}</span></h3>
+<p>{{ job.model_config }} · run <b>{{ job.run_name|default:"—" }}</b>{% if job.init_from %} · from {{ job.init_from.name }}{% endif %}
+ · overrides {{ job.overrides|join:", "|default:"none" }}</p>
+<p class="mut">created {{ job.created_at|date:"Y-m-d H:i" }}{% if job.started_at %} · started {{ job.started_at|date:"H:i" }}{% endif %}{% if job.finished_at %} · finished {{ job.finished_at|date:"H:i" }}{% endif %} · {{ job.run_dir }}</p>
+{% if job.result_model %}<p>New model: <b>{{ job.result_model.name }}</b> {% if job.result_model.is_active %}(active){% else %}<a href="{% url 'model-list' %}">activate it on the Models page</a>{% endif %}</p>{% endif %}
+{% if job.metrics %}<table>{% for k, v in job.metrics.items %}{% if k != "by_type" %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>{% endif %}{% endfor %}</table>{% endif %}
+{% if job.status == "queued" or job.status == "running" %}<form method="post">{% csrf_token %}<button class="sec">Cancel</button></form>{% endif %}
+</div>
+<div class="card"><h3>Log</h3><pre>{{ log|default:"(no output yet)" }}</pre></div>
+{% endblock %}

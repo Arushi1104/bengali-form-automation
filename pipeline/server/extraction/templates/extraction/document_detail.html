@@ -1,0 +1,36 @@
+{% extends "extraction/base.html" %}
+{% block head %}{% if doc.status == "queued" or doc.status == "processing" %}<meta http-equiv="refresh" content="3">{% endif %}{% endblock %}
+{% block content %}
+<div class="card">
+  <b>Document #{{ doc.pk }}</b> {{ doc.external_id }} <span class="st {{ doc.status }}">{{ doc.status }}</span>
+  <span class="mut"> · model {{ doc.model_version.name|default:"—" }}{% if doc.seconds %} · {{ doc.seconds }}s/page{% endif %}
+  {% if doc.reviewed_by %} · reviewed by {{ doc.reviewed_by }} {{ doc.reviewed_at|date:"Y-m-d H:i" }}{% endif %}</span>
+  {% if doc.status == "failed" %}<pre>{{ doc.error }}</pre>{% endif %}
+  {% if doc.status == "queued" or doc.status == "processing" %}<p class="mut">Waiting for the worker… this page refreshes automatically.</p>{% endif %}
+</div>
+<form method="post">{% csrf_token %}
+<div class="grid">
+  <div class="card pages">{% for p in pages %}<div class="mut">Page {{ p.number }} {% if p.parse_status and p.parse_status != "ok" %}<span class="flag">({{ p.parse_status }})</span>{% endif %}</div>
+    <a href="{% url 'page-image' p.pk %}" target="_blank"><img src="{% url 'page-image' p.pk %}" alt="page {{ p.number }}"></a>{% endfor %}</div>
+  <div class="card">
+    {% if fields %}
+    <p>{{ fields|length }} fields · {{ doc.n_flags }} flag{{ doc.n_flags|pluralize }} · {{ corrected }} corrected ·
+      {% if request.GET.order == "form" %}<a href="?">flagged first</a>{% else %}<a href="?order=form">form order</a>{% endif %}</p>
+    <div style="position:sticky;top:0;background:#fff;padding:6px 0;display:flex;gap:8px">
+      <button name="action" value="save" class="sec">Save</button>
+      <button name="action" value="approve">Save &amp; approve → next</button>
+      <button name="action" value="reprocess" class="sec" formnovalidate>Re-extract</button>
+    </div>
+    <table><tr><th>Field</th><th>Value</th><th>Conf.</th></tr>
+    {% for f in fields %}<tr class="{% if f.flags %}flagged{% endif %} {% if f.corrected %}corr{% endif %}">
+      <td><b>{{ f.key }}</b><div class="mut">p{{ f.page }} · {{ f.type }}</div>{% for fl in f.flags %}<div class="flag">{{ fl }}</div>{% endfor %}</td>
+      <td><input type="text" name="f_{{ f.key }}" value="{{ f.value|default_if_none:'' }}">
+        {% if f.corrected %}<div class="mut">model said: {{ f.predicted|default_if_none:"(blank)" }}</div>{% endif %}</td>
+      <td>{% if f.confidence is not None %}{{ f.confidence|floatformat:2 }}{% endif %}</td></tr>{% endfor %}
+    </table>
+    {% else %}<p class="mut">No fields yet.</p>
+    <button name="action" value="reprocess" class="sec">Re-extract</button>{% endif %}
+  </div>
+</div>
+</form>
+{% endblock %}

@@ -1,0 +1,15 @@
+torch>=2.3
+torchvision
+transformers>=4.49
+peft>=0.17
+accelerate
+pillow
+openpyxl
+pandas
+numpy
+pyyaml
+sentencepiece
+bitsandbytes>=0.45
+gradio>=4.40
+django>=5.0
+djangorestframework>=3.15

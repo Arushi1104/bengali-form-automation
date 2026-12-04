@@ -1,0 +1,16 @@
+{% extends "extraction/base.html" %}
+{% block content %}
+<div class="card"><h3>Model versions</h3>
+<table><tr><th>#</th><th>Name</th><th>Backend / base</th><th>Pages · fields</th><th>Test non-blank acc.</th><th>Checkpoint</th><th></th></tr>
+{% for m in models %}<tr><td>{{ m.pk }}</td><td>{{ m.name }} {% if m.is_active %}<span class="st reviewed">active</span>{% endif %}</td>
+<td>{{ m.backend }}<div class="mut">{{ m.base_model }}</div></td><td>{{ m.num_pages }} · {{ m.schema.fields|length }}</td>
+<td>{{ m.headline_metric|floatformat:3|default:"—" }}</td><td class="mut" style="word-break:break-all">{{ m.checkpoint_path }}</td>
+<td>{% if not m.is_active %}<form method="post" action="{% url 'model-activate' m.pk %}">{% csrf_token %}<button class="sec">Activate</button></form>{% endif %}</td></tr>
+{% empty %}<tr><td colspan="7" class="mut">No models registered.</td></tr>{% endfor %}</table></div>
+<div class="card" style="max-width:700px"><h3>Register a checkpoint</h3>
+<form method="post">{% csrf_token %}
+<p><label>Checkpoint folder on the server (…/runs/&lt;name&gt;/best)<input type="text" name="checkpoint_path" required></label></p>
+<p><label>Name (optional)<input type="text" name="name"></label></p>
+<p><label><input type="checkbox" name="activate" value="1"> make it the active model</label></p>
+<button>Register</button></form></div>
+{% endblock %}
